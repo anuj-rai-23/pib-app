@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",               // Modern JS features
+    "module": "commonjs",             // Node uses commonjs
+    "rootDir": ".",                    // Root directory for source files
+    "outDir": "dist",                  // Compiled JS goes here
+    "esModuleInterop": true,           // Allows import axios from 'axios'
+    "strict": true,                    // Enable strict type checking
+    "skipLibCheck": true               // Skip type checking of node_modules
+  },
+  "include": ["server.ts"]             // Only include server.ts
+}
